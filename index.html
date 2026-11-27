@@ -117,7 +117,7 @@ function open_(i){H=HYMNS[i];END=H.end;groups=H.groups;
  $('ht').textContent=H.ar;$('mean').textContent=H.mean;
  L.innerHTML='';groups.forEach(g=>{const d=document.createElement('div');d.className='line';
   d.innerHTML=W.slice(g[0],g[1]).map(w=>'<div class="w"><div class="c">'+tk(w.c)+'</div><div class="a">'+w.a+'</div></div>').join('');L.appendChild(d)});
- buildRows();$('home').classList.add('hide');$('pl').classList.remove('hide');showTab(1);
+ buildRows();$('home').classList.add('hide');$('tp').classList.add('hide');$('pl').classList.remove('hide');showTab(1);window.scrollTo(0,0);
  cancelAnimationFrame(raf);if(q===null)(function f(){render(a.currentTime);raf=requestAnimationFrame(f)})();else render(parseFloat(q))}
 const ends=()=>W.map((w,i)=>i<W.length-1?W[i+1].s:END);
 function buildRows(){R.innerHTML='';W.forEach((w,i)=>{const r=document.createElement('div');r.className='row';r.id='r'+i;
