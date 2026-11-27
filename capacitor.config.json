@@ -1,0 +1,9 @@
+{
+  "appId": "com.deacons.hymns",
+  "appName": "ألحان الشمامسة",
+  "webDir": "www",
+  "server": {
+    "url": "https://kerolosmichelle.github.io/deacons-hymns/",
+    "cleartext": false
+  }
+}
